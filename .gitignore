@@ -7,3 +7,5 @@
 .direnv
 perf.data
 perf.data.old
+
+!CLAUDE.md
